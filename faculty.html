@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <h2 class="logo">Faculty Hub</h2>
+            <ul class="nav">
+                <li class="active">Dashboard</li>
+                <li>Activity Tracker</li>
+                <li>Student Details</li>
+                <li>Approvals</li>
+                <li>Settings</li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-header">
+                <h1>Welcome, Faculty!</h1>
+                <div class="profile">
+                    <div class="dark-toggle-header">
+                        <span class="sun">🌞</span>
+                        <input type="checkbox" id="eggToggleHeader">
+                        <label for="eggToggleHeader" class="egg"></label>
+                        <span class="moon">🌙</span>
+                    </div>
+                    
+                    <!-- Profile -->
+                    <img src="/sources/faculty_icon.JPG" alt="Profile Picture">
+                    <span>Faculty</span>
+                </div>
+            </header>
+
+            <section class="stats-cards">
+                <div class="stat-card">
+                    <h2>Activity Tracker</h2>
+                    <p>15</p>
+                </div>
+                <div class="stat-card">
+                    <h2>Student Details</h2>
+                    <p>120</p>
+                </div>
+                <div class="stat-card">
+                    <h2>Approvals</h2>
+                    <p>8</p>
+                </div>
+            </section>
+
+            <section class="recent-activities">
+                <h2>Recent Faculty Actions</h2>
+                <ul>
+                    <li><span>Approved Project 1</span> <span class="time">1 hour ago</span></li>
+                    <li><span>Reviewed Certifications</span> <span class="time">3 hours ago</span></li>
+                </ul>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

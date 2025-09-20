@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Student Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">Smart Student Hub</h2>
+            <ul class="nav">
+                <li class="active">Dashboard</li>
+                <li>Activities</li>
+                <li>Portfolio</li>
+                <li>Settings</li>
+            </ul>
+            <!-- <button id="darkModeToggle">Toggle Dark Mode</button> -->
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <h1>Welcome, Student!</h1>
+                <div class="profile">
+                    <!-- Toggle Button -->
+                    <div class="dark-toggle-header">
+                        <span class="sun">🌞</span>
+                        <input type="checkbox" id="eggToggleHeader">
+                        <label for="eggToggleHeader" class="egg"></label>
+                        <span class="moon">🌙</span>
+                    </div>
+            
+                    <!-- Profile -->
+                    <img src="/sources/student_icon.JPG" alt="Profile Picture">
+                    <span>Barshita</span>
+                </div>
+            </header>
+
+
+
+            <!-- Statistics Cards -->
+            <section class="stats-cards">
+                <div class="stat-card">
+                    <h2>Activities</h2>
+                    <p>24</p>
+                </div>
+                <div class="stat-card">
+                    <h2>Completed Tasks</h2>
+                    <p>18</p>
+                </div>
+                <div class="stat-card">
+                    <h2>Portfolio Items</h2>
+                    <p>12</p>
+                </div>
+            </section>
+
+            <!-- Recent Activities -->
+            <section class="recent-activities">
+                <h2>Recent Activities</h2>
+                <ul>
+                    <li><span>Submitted Certifications</span> <span class="time">2 hours ago</span></li>
+                    <li><span>Completed Workshps</span> <span class="time">5 hours ago</span></li>
+                    <li><span>Added Project Ideas</span> <span class="time">1 day ago</span></li>
+                </ul>
+            </section>
+
+            <!-- Portfolio -->
+            <section class="portfolio">
+                <h2>Portfolio</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-card">
+                        <img src="/sources/project_icon.JPG" alt="Project">
+                        <p>Project 1</p>
+                    </div>
+                    <div class="portfolio-card">
+                        <img src="/sources/project_icon.JPG" alt="Project">
+                        <p>Project 2</p>
+                    </div>
+                    <div class="portfolio-card">
+                        <img src="/sources/project_icon.JPG" alt="Project">
+                        <p>Project 3</p>
+                    </div>
+                    <div class="portfolio-card">
+                        <img src="https://via.placeholder.com/150" alt="Project">
+                        <p>Project 4</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
